@@ -1,2 +1,5 @@
-# Stars-erikaheidi
-GitHub Stars profile: Erika Heidi (@erikaheidi)
+# Erika Heidi
+
+![ Erika Heidi ](https://github.com/erikaheidi.png?size=200)
+
+GitHub profile: https://github.com/erikaheidi
