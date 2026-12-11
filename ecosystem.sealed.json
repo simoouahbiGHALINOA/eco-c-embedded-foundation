@@ -1,0 +1,8 @@
+{
+  "algorithm": "aes-256-gcm",
+  "repository": "eco-c-embedded-foundation",
+  "iv": "c9sRgEePkOKnwnmy",
+  "authTag": "yY3sWmpVgzbUsqR2jMArQQ",
+  "ciphertext": "mDRl-vR8KTz5fDwdIvbTGD2BLWKKrXK3GzObKFp7ZLdchTCZ6d3Lssk0mRd0xHTZAFk5JNT-ezLEvd-jelCcLNlsAEbl-pURfaHoexjEESGcc6n3EdKTJs__aU_1pxubqayJWLzwpsvkJaPpG6hYuWN_mthB6aqLUwOors79eMe0cUW8S0QwdRQNKNyPXYS3XzTCQ8M4Cs6POJg0LmyZOp6BPjks5MPDWQYz9o5xY9fd5CjEln4-m_9eGTREw2qMUGV-sT7dhuwiK73XMybzVkwF2qf100XRoUIJoUDZzjnGBR7l4fwXf6zRfD0UWw-EUfHDvRBKWOCo1eP0m1-n7gdgSgFnEOBhTTG01LvXx5Kve6To-lqAsqNlHrWOXU3iscP9jtB5hB_V_5UGjJIrVGRodBFISRaHd6iZZVPKj7_re1uRxUwlw2-aSiZ-IJIgAfdcFmgJz0CQqyJr66J2V2_nKHRjtISxp6m-sFcS4uCXw9-NV6Vef666CxLnhXVOvMRT0rzLRg4lr3GaSfEwpPQ5-SUakF4ArHoLeFJ7uzEbF8cYbe9uKVCavtzexcXIHFPA81Satj41Gju-92a34CelbUCpNXt02DFJiEkuMTMTcfgSeQbsZwqjAkdQo4Gg_vVJ39g8yVCq_9BlVccSt5x-9GRosSc1sSNw7PW1KeVNMN-Ps3UF9lr0JPWHlGHE-k3uS7QntGd5kWO7TqYUWIuocPeygja4nBpknJmIYdoSPAyYHU--i_1VdVm3OlJ4cA",
+  "encryptedAt": "2026-12-11T05:29:19.871Z"
+}
